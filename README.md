@@ -52,6 +52,16 @@ The backend is available on `:8000` and the frontend on `:3000`. Docker Compose 
 local PostgreSQL service (`db`) and sets `DATABASE_URL` for the backend automatically.
 `ODDS_API_KEY` is optional; bookmaker odds are unavailable when it is unset.
 
+### Populate the local database
+
+The Compose database starts empty, and the local override disables the periodic sync loops. To load the historical dataset (and sync the current season on later runs), execute the scraper inside the backend container:
+
+```sh
+docker compose exec backend python scrape_job.py
+```
+
+On an empty database this runs the full historical scrape; when matches already exist it syncs the current season. The scraper calls the public NRL API and writes to `DATABASE_URL`. Compose defaults that URL to its local `db` service. Before running the command, check that `DATABASE_URL` has not been overridden to point at a remote or production database.
+
 ### Local database safety
 
 `docker compose up --build` also loads `docker-compose.override.yml`, which starts the

@@ -74,6 +74,8 @@ docs/       Architecture decision records and other reference docs
 
 ## Documentation
 
+- [Local development](docs/development.md) — setup, configuration and local safety notes
+- [Deploying to Render](docs/deployment.md) — production services, environment variables and health checks
 - [`AGENTS.md`](AGENTS.md) — architecture, data flow, caching layers, and other details for
   anyone (human or AI agent) working on this codebase
 - [`docs/adr/`](docs/adr) — architecture decision records explaining *why* certain non-obvious

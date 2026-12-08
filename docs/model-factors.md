@@ -5,6 +5,8 @@ whoever is next tuning it. This used to be rendered as an in-app "How the Model 
 page (`/models`); it was moved here since it's documentation, not a user-facing feature,
 and doesn't need to ship in the frontend bundle or take up a nav slot.
 
+For the evaluation metrics and guardrails used when assessing model changes, see the [2026 model review](model-review-2026.md). The [architecture decision record index](adr/README.md) explains related modelling decisions.
+
 See `AGENTS.md`'s "Model: V3 only" section for how this fits into the codebase (single
 model version, no `model_version` branching).
 

@@ -19,6 +19,6 @@ The displayed scoreline is a separate projection based on recent and season scor
 - These are estimates from historical match data, not guarantees or betting advice.
 - The amount of history differs between players, teams and venues. Early-season estimates receive a discount because less current-season data is available.
 - Some situational adjustments are skipped when season or round context is unavailable.
-- Use the [accuracy page](/accuracy) to review past performance alongside the sample size; a short run of results is not enough to establish model quality.
+- Use the app's `/accuracy` page to review past performance alongside the sample size; a short run of results is not enough to establish model quality.
 - For the metrics and guardrails used to assess model changes, see the [2026 model review](model-review-2026.md).
 
